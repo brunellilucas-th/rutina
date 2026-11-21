@@ -180,6 +180,52 @@ export const DAYS = [
       "rest": 0
      }
     ]
+   },
+   {
+    "kind": "extra",
+    "circuit": false,
+    "ex": [
+     {
+      "name": "Zancadas con mancuernas",
+      "note": "Piernas · 10/10, caminando o en el lugar.",
+      "reps": [
+       "10",
+       "10",
+       "10"
+      ],
+      "rest": 60
+     },
+     {
+      "name": "Extensión de cuádriceps",
+      "note": "Piernas · en máquina.",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 60
+     },
+     {
+      "name": "Patada de glúteo en polea",
+      "note": "Glúteos · 12/12, tobillera en polea baja.",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 45
+     },
+     {
+      "name": "Puente de glúteo a una pierna",
+      "note": "Glúteos · 12/12, en colchoneta.",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 45
+     }
+    ]
    }
   ]
  },
@@ -336,6 +382,52 @@ export const DAYS = [
        "20 min"
       ],
       "rest": 0
+     }
+    ]
+   },
+   {
+    "kind": "extra",
+    "circuit": false,
+    "ex": [
+     {
+      "name": "Press de pecho en máquina",
+      "note": "Pecho",
+      "reps": [
+       "10",
+       "10",
+       "10"
+      ],
+      "rest": 90
+     },
+     {
+      "name": "Aperturas con mancuernas en banco plano",
+      "note": "Pecho",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 60
+     },
+     {
+      "name": "Fondos en banco",
+      "note": "Tríceps · con el peso del cuerpo.",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 60
+     },
+     {
+      "name": "Patada de tríceps con mancuerna",
+      "note": "Tríceps · 12/12.",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 45
      }
     ]
    }
@@ -521,6 +613,52 @@ export const DAYS = [
       "rest": 0
      }
     ]
+   },
+   {
+    "kind": "extra",
+    "circuit": false,
+    "ex": [
+     {
+      "name": "Remo con mancuerna a un brazo",
+      "note": "Espalda · 10/10, apoyado en un banco.",
+      "reps": [
+       "10",
+       "10",
+       "10"
+      ],
+      "rest": 60
+     },
+     {
+      "name": "Remo sentado en polea baja",
+      "note": "Espalda",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 90
+     },
+     {
+      "name": "Curl concentrado",
+      "note": "Bíceps · 12/12, sentado.",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 45
+     },
+     {
+      "name": "Curl en polea baja con barra",
+      "note": "Bíceps",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 60
+     }
+    ]
    }
   ]
  },
@@ -667,6 +805,32 @@ export const DAYS = [
        "25 min"
       ],
       "rest": 0
+     }
+    ]
+   },
+   {
+    "kind": "extra",
+    "circuit": false,
+    "ex": [
+     {
+      "name": "Press Arnold",
+      "note": "Hombros · sentado, con mancuernas.",
+      "reps": [
+       "10",
+       "10",
+       "10"
+      ],
+      "rest": 90
+     },
+     {
+      "name": "Elevación lateral en polea a un brazo",
+      "note": "Hombros · 12/12, polea baja.",
+      "reps": [
+       "12",
+       "12",
+       "12"
+      ],
+      "rest": 45
      }
     ]
    }

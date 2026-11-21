@@ -5,7 +5,7 @@ import { DAYS } from "../../utils/data";
 
 // Pantalla redonda de 480 x 480
 const ORANGE = 0xff7a33, WHITE = 0xffffff, GREY = 0x9a958c, GREEN = 0x2f9e5a, DARK = 0x2a2826, BLUE = 0x5b9bd5;
-const KIND_LABEL = { warm: "ENTRADA EN CALOR", main: "PRINCIPAL", bi: "BISERIE", core: "CORE · PLUS", cardio: "CINTA · PLUS" };
+const KIND_LABEL = { warm: "ENTRADA EN CALOR", main: "PRINCIPAL", bi: "BISERIE", core: "CORE · PLUS", cardio: "CINTA · PLUS", extra: "EXTRA · PLUS" };
 
 // Arma la lista de pasos del día: cada serie es un paso.
 // Biseries y circuitos de entrada en calor van intercalados (A1, B1, A2, B2...).
@@ -78,7 +78,7 @@ function showStep() {
   keepScreenOn(60000);
   if (state.pos >= state.steps.length) return showDone();
   const { b, e, i } = state.steps[state.pos];
-  const plus = b.kind === "core" || b.kind === "cardio";
+  const plus = b.kind === "core" || b.kind === "cardio" || b.kind === "extra";
   text(90, 34, 300, 36, 24, plus ? BLUE : GREY, (state.pos + 1) + "/" + state.steps.length + " · " + KIND_LABEL[b.kind]);
   text(40, 72, 400, 112, 36, WHITE, e.name, true);
   text(90, 186, 300, 36, 26, GREY, e.reps.length > 1 ? "Serie " + (i + 1) + " de " + e.reps.length : "");
